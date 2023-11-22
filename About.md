@@ -1,0 +1,7 @@
+* Cubineum is a public blockchain protocol for aggregating, verifying and validating data that is stored in private and public ecosystems, as well as permissioned and permissionless networks.
+Cubineum turns raw data into meaningful information by bridging siloed datasets.
+Thus, Cubineum Network instills trust in this data, plus creates a reliable level of transactions for the industry and the public sector of the economy.
+
+* The idea of the project developers is to create an easy-to-use and secure platform for KYC/AML identification and user certification (which can guarantee the safety of data) and via blockchain, reduce storage costs and increase efficiency. Cubineum encourages clients to work on adding context to data, thereby creating authentic digital structures of reputation, identity and creditworthiness.
+
+* Cubineum Network creates regulatory-compliant tools for decentralized finance (DeFi), bridging the gap between centralized and decentralized organizations and making it easier for them to enter the blockchain world. Their goal is to aid mainstream financial institutions into DeFi and participate in a compliant manner. This could potentially attract large capital inflows and millions of users from mainstream markets into crypto.
